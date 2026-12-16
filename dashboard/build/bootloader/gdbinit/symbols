@@ -6,4 +6,4 @@ set confirm off
 set confirm on
 
 # Load application symbols
-file /home/stateless/code/espidf/dashboard/build/bootloader/bootloader.elf
+file /home/stateless/code/ssh/sticky-multimedia/dashboard/build/bootloader/bootloader.elf

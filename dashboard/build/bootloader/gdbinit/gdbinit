@@ -1,2 +1,2 @@
-source /home/stateless/code/espidf/dashboard/build/bootloader/gdbinit/symbols
-source /home/stateless/code/espidf/dashboard/build/bootloader/gdbinit/connect
+source /home/stateless/code/ssh/sticky-multimedia/dashboard/build/bootloader/gdbinit/symbols
+source /home/stateless/code/ssh/sticky-multimedia/dashboard/build/bootloader/gdbinit/connect

@@ -10,18 +10,18 @@ if(NOT EXISTS "/nix/store/9hd7qlbpsm8gzk041p1256y6x4ggzp8w-esp-idf-v5.5.2/compon
   file(MAKE_DIRECTORY "/nix/store/9hd7qlbpsm8gzk041p1256y6x4ggzp8w-esp-idf-v5.5.2/components/bootloader/subproject")
 endif()
 file(MAKE_DIRECTORY
-  "/home/stateless/code/espidf/dashboard/build/bootloader"
-  "/home/stateless/code/espidf/dashboard/build/bootloader-prefix"
-  "/home/stateless/code/espidf/dashboard/build/bootloader-prefix/tmp"
-  "/home/stateless/code/espidf/dashboard/build/bootloader-prefix/src/bootloader-stamp"
-  "/home/stateless/code/espidf/dashboard/build/bootloader-prefix/src"
-  "/home/stateless/code/espidf/dashboard/build/bootloader-prefix/src/bootloader-stamp"
+  "/home/stateless/code/ssh/sticky-multimedia/dashboard/build/bootloader"
+  "/home/stateless/code/ssh/sticky-multimedia/dashboard/build/bootloader-prefix"
+  "/home/stateless/code/ssh/sticky-multimedia/dashboard/build/bootloader-prefix/tmp"
+  "/home/stateless/code/ssh/sticky-multimedia/dashboard/build/bootloader-prefix/src/bootloader-stamp"
+  "/home/stateless/code/ssh/sticky-multimedia/dashboard/build/bootloader-prefix/src"
+  "/home/stateless/code/ssh/sticky-multimedia/dashboard/build/bootloader-prefix/src/bootloader-stamp"
 )
 
 set(configSubDirs )
 foreach(subDir IN LISTS configSubDirs)
-    file(MAKE_DIRECTORY "/home/stateless/code/espidf/dashboard/build/bootloader-prefix/src/bootloader-stamp/${subDir}")
+    file(MAKE_DIRECTORY "/home/stateless/code/ssh/sticky-multimedia/dashboard/build/bootloader-prefix/src/bootloader-stamp/${subDir}")
 endforeach()
 if(cfgdir)
-  file(MAKE_DIRECTORY "/home/stateless/code/espidf/dashboard/build/bootloader-prefix/src/bootloader-stamp${cfgdir}") # cfgdir has leading slash
+  file(MAKE_DIRECTORY "/home/stateless/code/ssh/sticky-multimedia/dashboard/build/bootloader-prefix/src/bootloader-stamp${cfgdir}") # cfgdir has leading slash
 endif()
