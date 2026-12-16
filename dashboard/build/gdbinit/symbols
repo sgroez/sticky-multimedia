@@ -1,0 +1,9 @@
+
+
+# Load bootloader symbols
+set confirm off
+    add-symbol-file /home/stateless/code/espidf/dashboard/build/bootloader/bootloader.elf
+set confirm on
+
+# Load application symbols
+file /home/stateless/code/espidf/dashboard/build/sticky_dashboard_demo.elf

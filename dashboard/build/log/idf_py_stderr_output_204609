@@ -1,0 +1,36 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/nix/store/a5az428m8jnkm9005jb3wwkkcjkrbbsr-python3-3.14.10-env/bin/python -DESP_PLATFORM=1 -DIDF_TARGET=esp32s3 -DCCACHE_ENABLE=0 /home/stateless/code/espidf/dashboard
+CMake Warning (author) at /nix/store/g19cd27vf7sznmddvsj05gvgjbf0z9ma-cmake-4.5.0/share/cmake-4.5/Modules/ExternalProject.cmake:2688 (message):
+  Policy CMP0225 is not set: ExternalProject sets CMAKE_INSTALL_PREFIX to
+  <INSTALL_DIR> in the default configure command.  Run "cmake --help-policy
+  CMP0225" for policy details.  Use the cmake_policy command to set the
+  policy and suppress this warning.
+
+  ExternalProject_Add(bootloader) uses the default configure command without
+  a CMAKE_INSTALL_PREFIX.  The OLD behavior leaves the external project's
+  install prefix at the CMake default; the NEW behavior sets it to
+  <INSTALL_DIR>.
+Call Stack (most recent call first):
+  /nix/store/g19cd27vf7sznmddvsj05gvgjbf0z9ma-cmake-4.5.0/share/cmake-4.5/Modules/ExternalProject.cmake:2833 (_ep_extract_configure_command)
+  /nix/store/g19cd27vf7sznmddvsj05gvgjbf0z9ma-cmake-4.5.0/share/cmake-4.5/Modules/ExternalProject.cmake:3316 (_ep_add_configure_command)
+  /nix/store/9hd7qlbpsm8gzk041p1256y6x4ggzp8w-esp-idf-v5.5.2/components/bootloader/project_include.cmake:131 (externalproject_add)
+  /nix/store/9hd7qlbpsm8gzk041p1256y6x4ggzp8w-esp-idf-v5.5.2/tools/cmake/build.cmake:467 (include)
+  /nix/store/9hd7qlbpsm8gzk041p1256y6x4ggzp8w-esp-idf-v5.5.2/tools/cmake/build.cmake:718 (__build_process_project_includes)
+  /nix/store/9hd7qlbpsm8gzk041p1256y6x4ggzp8w-esp-idf-v5.5.2/tools/cmake/project.cmake:740 (idf_build_process)
+  CMakeLists.txt:4 (project)
+This warning is for project developers.  Use -Wno-author to suppress it.
+
+Traceback (most recent call last):
+  File "/nix/store/9hd7qlbpsm8gzk041p1256y6x4ggzp8w-esp-idf-v5.5.2/components/esp_rom/gen_gdbinit.py", line 72, in <module>
+    gdbinit_lines = generate_gdbinit_rom_add_symbols(target)
+  File "/nix/store/9hd7qlbpsm8gzk041p1256y6x4ggzp8w-esp-idf-v5.5.2/components/esp_rom/gen_gdbinit.py", line 32, in generate_gdbinit_rom_add_symbols
+    raise EnvironmentError(
+        'ESP_ROM_ELF_DIR environment variable is not defined. Please try to run IDF "install" and "export" scripts.')
+OSError: ESP_ROM_ELF_DIR environment variable is not defined. Please try to run IDF "install" and "export" scripts.
+CMake Warning at /nix/store/9hd7qlbpsm8gzk041p1256y6x4ggzp8w-esp-idf-v5.5.2/tools/cmake/gdbinit.cmake:52 (message):
+  Error while generating esp_rom gdbinit
+Call Stack (most recent call first):
+  /nix/store/9hd7qlbpsm8gzk041p1256y6x4ggzp8w-esp-idf-v5.5.2/tools/cmake/project.cmake:356 (__generate_gdbinit)
+  /nix/store/9hd7qlbpsm8gzk041p1256y6x4ggzp8w-esp-idf-v5.5.2/tools/cmake/project.cmake:974 (__project_info)
+  CMakeLists.txt:4 (project)
+
+
